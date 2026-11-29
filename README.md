@@ -89,3 +89,9 @@ pkg install termux-ai
 
 
 *Version 3.0 | Jan 22 2025 | No root required*
+
+---
+
+## صفحهٔ معرفی HTML
+
+[مشاهدهٔ فایل معرفی پروژه](./project.html)
